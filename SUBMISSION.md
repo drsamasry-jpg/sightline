@@ -2,15 +2,15 @@
 
 **App name:** Sightline
 **App URL:** https://sightline.pollinations.app
-**Repository:** TODO — public GitHub repository URL
+**Repository:** https://github.com/drsamasry-jpg/sightline
 **Category:** learn
 **Platform:** web
 **Language:** en
 **Quest:** #20023
 
-## Description
+**Description:** Point your phone at the world and get a field-guide explanation of what is visible. Sightline uses a Pollinations vision model and lets each visitor pay from their own balance through Pollinations Pay.
 
-Point your phone at the world and get a field-guide explanation of what is visible. Sightline uses a Pollinations vision model and lets each visitor pay from their own Pollinations balance through Pollinations Pay.
+![Sightline screenshot](https://raw.githubusercontent.com/drsamasry-jpg/sightline/master/screenshot.png)
 
 ## Checklist
 
@@ -21,5 +21,5 @@ Point your phone at the world and get a field-guide explanation of what is visib
 - [x] Browser speech playback
 - [x] Local history
 - [x] Visible Pollinations credit badge
-- [ ] Public GitHub repository
+- [x] Public GitHub repository
 - [ ] Submit the app-submission issue with #20023 in the Quest field
