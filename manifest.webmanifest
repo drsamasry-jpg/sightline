@@ -1,0 +1,18 @@
+{
+  "name": "Sightline — Point. Learn.",
+  "short_name": "Sightline",
+  "description": "Point your camera at anything and learn what you see.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050814",
+  "theme_color": "#070b18",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
