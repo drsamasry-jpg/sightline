@@ -3,12 +3,13 @@
 **App name:** Sightline
 **App URL:** https://sightline.pollinations.app
 **Repository:** https://github.com/drsamasry-jpg/sightline
+**Submission:** https://github.com/pollinations/pollinations/issues/20783
 **Category:** learn
 **Platform:** web
 **Language:** en
 **Quest:** #20023
 
-**Description:** Point your phone at the world and get a field-guide explanation of what is visible. Sightline uses a Pollinations vision model and lets each visitor pay from their own balance through Pollinations Pay.
+**Description:** Point your camera and learn what you see. Sightline explains plants, rocks, buildings and art with a Pollinations vision model; visitors pay from their own balance via Pollinations Pay.
 
 ![Sightline screenshot](https://raw.githubusercontent.com/drsamasry-jpg/sightline/master/screenshot.png)
 
@@ -22,4 +23,6 @@
 - [x] Local history
 - [x] Visible Pollinations credit badge
 - [x] Public GitHub repository
-- [ ] Submit the app-submission issue with #20023 in the Quest field
+- [x] Submit the app-submission issue with #20023 in the Quest field
+
+Latest review: `APP-REVIEW` — ready for human review.
